@@ -1,0 +1,68 @@
+{
+  "display_name": "LinkX",
+  "handle": "@thereallinkx",
+  "tagline": "Hi, I'm LinkX\n- Solo Developer\n- Working on AI & Discord Bots\n- TOTK & BOTW Gamer\n\nCurrently working on learning java, but mostly codes in python. I'm most active on discord and play games often in VC. I'm a long time discord user- (*this is my new account*) and know the platform better than most people. Ask me for help with certain things and I'm open to chat. \n\n**DO NOT** ask me to code you bots, websites, or other things. My work is for myself and for fun. Thanks!\n",
+  "location": "North America - East Coast",
+  "status_text": "Currently working on project ANTI AI",
+  "accent_color": "#bd0000",
+  "secondary_color": "#520043",
+  "embed_title": "LinkX's Bio",
+  "embed_description": "This is LinkX's website that contains his full bio, socials, and projects.",
+  "embed_color": "#dc2626",
+  "font_style": "sans",
+  "avatar_shape": "circle",
+  "card_style": "glass",
+  "bg_mode": "blood_grid",
+  "card_opacity": 78,
+  "card_blur": 20,
+  "glow_intensity": 77,
+  "show_views": false,
+  "views": 1382,
+  "tags": [
+    "Solo Developer",
+    "Server Administrator",
+    "Gamer",
+    "Unemployed Chud"
+  ],
+  "banner_url": "https://cdn.discordapp.com/banners/1192929013669298319/a_d4273cc73d77cdb94c6264a1f2cf8cea.webp?size=1536&animated=true",
+  "audio_url": "",
+  "audio_title": "ambient track",
+  "links": [
+    {
+      "icon": "↗",
+      "label": "Discord",
+      "url": "https://discord.com/users/1192929013669298319",
+      "sub": "@thereallinkx"
+    },
+    {
+      "icon": "↗",
+      "label": "Community Server",
+      "url": "https://discord.gg/7AX8e8CrzJ",
+      "sub": "Humens"
+    },
+    {
+      "icon": "↗",
+      "label": "Archive",
+      "url": "https://discord.gg/MGNFncq5Zk",
+      "sub": "The LinkX Archive"
+    },
+    {
+      "icon": "↗",
+      "label": "X (Twitter)",
+      "url": "https://x.com/thereallinkx",
+      "sub": "@thereallinkx"
+    },
+    {
+      "icon": "↗",
+      "label": "Roblox",
+      "url": "https://www.roblox.com/users/3836354450/profile",
+      "sub": "@thereallinkx"
+    },
+    {
+      "icon": "↗",
+      "label": "Steam",
+      "url": "https://steamcommunity.com/profiles/76561199790643281",
+      "sub": "sweatingforgames"
+    }
+  ]
+}
